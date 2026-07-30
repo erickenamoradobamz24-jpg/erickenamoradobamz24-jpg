@@ -8,8 +8,8 @@ Construyo proyectos personales orientados a QA manual, validaci처n, documentaci�
 
 Aplicaci처n web para revisar respuestas de inteligencia artificial mediante cinco criterios verificables, alertas de riesgo, trazabilidad SHA-256 y una decisi처n humana final.
 
-- [Abrir la aplicaci처n](https://erickenamoradobamz24-jpg.github.io/ai-response-auditor/)
-- [Consultar el c처digo y la evidencia de validaci처n](https://github.com/erickenamoradobamz24-jpg/ai-response-auditor)
+- [Abrir la aplicaci처n](https://erick-enamorado.github.io/ai-response-auditor/)
+- [Consultar el c처digo y la evidencia de validaci처n](https://github.com/erick-enamorado/ai-response-auditor)
 
 ## Enfoque de trabajo
 
