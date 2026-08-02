@@ -2,6 +2,12 @@
 
 Construyo proyectos personales orientados a QA manual, validación, documentación técnica, trazabilidad y revisión humana de resultados asistidos por IA.
 
+## Portafolio técnico
+
+**[Abrir el portafolio completo](https://erick-enamorado.github.io/)**
+
+El portafolio central reúne todas las aplicaciones públicas y se actualizará con cada proyecto nuevo que complete su validación.
+
 ## Proyectos publicados
 
 ### Context Trace
