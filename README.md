@@ -1,8 +1,15 @@
 # Erick Enamorado
 
-Construyo proyectos personales orientados a QA manual, validación, documentación técnica y revisión humana de resultados.
+Construyo proyectos personales orientados a QA manual, validación, documentación técnica, trazabilidad y revisión humana de resultados asistidos por IA.
 
 ## Proyectos publicados
+
+### Context Trace
+
+Aplicación web local-first para organizar hechos, decisiones, requisitos, evidencias, riesgos y dependencias en un grafo visual. Incluye auditoría de integridad, procedencia explícita y generación de contexto compacto para continuar proyectos asistidos por IA.
+
+- [Abrir la aplicación](https://erick-enamorado.github.io/context-trace/)
+- [Consultar el código y la documentación](https://github.com/erick-enamorado/context-trace)
 
 ### AI Response Auditor
 
